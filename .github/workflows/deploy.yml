@@ -34,7 +34,9 @@ jobs:
       run: pnpm install
       
     - name: Build and export
-      run: pnpm build
+      run: |
+        pnpm build
+        pnpm export
       
     - name: Add .nojekyll file
       run: touch out/.nojekyll
