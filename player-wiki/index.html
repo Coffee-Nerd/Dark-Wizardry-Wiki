@@ -125,7 +125,7 @@ article pre .glyph svg{position:absolute;width:100%;height:100%;top:0;left:0;poi
 footer kbd{color:#ebdbb2;font:14px Consolas,monospace;white-space:nowrap}
 body{background:#101112}header{background:#151617;border-color:#302f2d}input,select,#results{background:#1a1b1c}
 .row,.freshness,footer{border-color:#343432}code,.code{background:#19211d}
-.links a:last-child{color:#fabd2f}nav{gap:12px}.links{gap:15px}
+nav{gap:12px}.links{gap:15px}
 @media(min-width:1081px) and (max-width:1210px){.search{max-width:185px}.links{gap:11px}}
 @media(max-width:650px){.links a:last-child{grid-column:1/-1}}
 .freshness code{white-space:nowrap}
@@ -135,23 +135,28 @@ body{background:#101112}header{background:#151617;border-color:#302f2d}input,sel
 main :is(a,input,select,button,pre,[id]){scroll-margin-top:92px}
 header{
   position:sticky;top:0;z-index:20;
-  border-bottom:1px solid rgba(235,219,178,.15);
-  box-shadow:inset 0 1px 0 #ffffff08,0 5px 20px #0003;
+  background:#0c0d0e;
+  border-bottom:1px solid rgba(189,174,147,.14);
+  box-shadow:0 4px 16px #0002;
 }
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   header{
-    background:linear-gradient(180deg,rgba(31,32,32,.82),rgba(17,18,19,.73));
-    -webkit-backdrop-filter:blur(18px) saturate(135%);
-    backdrop-filter:blur(18px) saturate(135%);
+    background:linear-gradient(180deg,rgba(13,14,15,.9),rgba(9,10,11,.84));
+    -webkit-backdrop-filter:blur(18px) saturate(90%);
+    backdrop-filter:blur(18px) saturate(90%);
   }
 }
 @media(prefers-reduced-transparency:reduce){
-  header{background:#151617;-webkit-backdrop-filter:none;backdrop-filter:none}
+  header{background:#0c0d0e;-webkit-backdrop-filter:none;backdrop-filter:none}
 }
 .brand,.links a{white-space:nowrap}
-.links a{color:#d5c4a1}
-.search input{background:#10111299;border-color:#ebdbb22e}
-.search input:focus{background:#151617}
+.brand{color:#dbcaa7}.brand svg{color:#d6a344}
+.links a{color:#bdae93}
+.links a.on{color:#e1ae50}
+.links a:hover,.brand:hover{color:#ebdbb2}
+.search input{background:#090a0bb3;border-color:#bdae932e}
+.search input::placeholder,.search svg{color:#a39683}
+.search input:focus{background:#101112}
 #results{top:calc(100% + 8px);max-height:min(65dvh,calc(100dvh - 90px))}
 @media(max-width:1150px){
   main :is(a,input,select,button,pre,[id]){scroll-margin-top:118px}
@@ -160,7 +165,7 @@ header{
   .links{display:flex;order:3;width:100%;margin:0;gap:21px;overflow-x:auto;scrollbar-width:none}
   .links::-webkit-scrollbar{display:none}
   .links a{padding:9px 0 11px;flex:none}
-  .links a.on{box-shadow:inset 0 -2px #fabd2f}
+  .links a.on{box-shadow:inset 0 -2px #d6a344}
 }
 @media(max-width:650px){
   .brand{font-size:18px;gap:6px}
