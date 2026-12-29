@@ -190,7 +190,7 @@ header{
 <path d="M1 2Q5 1 7 10L10 19L15 3L20 19Q24 5 28 2" stroke="#b0f2e8" stroke-width="1.65"/>
 <path d="M2 4L9 9L16 5L20 12L27 4M5 3L10 16L15 10L21 17L24 6" stroke="#76d6d0" stroke-width=".8"/>
 </svg><span>izardry</span></a>
-<div class="links"><a href="#home">Home</a><a href="#guides">Guides</a><a href="#commands">Commands</a><a href="#classes">Classes</a><a href="#races">Races</a><a href="#skills">Skills</a><a href="#spellbook">Spellbook</a><a href="#atlas">Atlas</a><a href="#builder">Builder login</a></div><div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input id="find" type="search" aria-label="Search wiki" placeholder="Search the wiki…  /"><div id="results"></div></div></nav></header>
+<div class="links"><a href="#home">Home</a><a href="#guides">Guides</a><a href="#commands">Commands</a><a href="#classes">Classes</a><a href="#races">Races</a><a href="#skills">Skills</a><a href="#spellbook">Spellbook</a><a href="#atlas">Atlas</a><a href="https://darkwiz.org/builder/">Builder login</a></div><div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input id="find" type="search" aria-label="Search wiki" placeholder="Search the wiki…  /"><div id="results"></div></div></nav></header>
 <main id="main"></main><footer>Dark Wizardry &nbsp; / &nbsp; Player wiki &nbsp; · &nbsp; Based on in-game help and spell data.
 <p><kbd>Ctrl / ⌘ + K</kbd> Search &nbsp; · &nbsp; <kbd>↑ ↓</kbd> Select &nbsp; · &nbsp; <kbd>Enter</kbd> Open &nbsp; · &nbsp; <kbd>Esc</kbd> Close or go back &nbsp; · &nbsp; <kbd>Backspace</kbd> Previous page</p></footer>
 <script>
@@ -269,7 +269,7 @@ function render(){
  if(pages[k]){$('#main').innerHTML=article(k,cat);if($('.toggle'))$('.toggle').onclick=()=>$('pre').classList.toggle('mono')}
  else if(k==='builder'){
    document.title='Builder login · Dark Wizardry';
-   $('#main').innerHTML='<article><div class="eyebrow">Dark Wizardry</div><h1>Builder library</h1><p>Builder sign-in is not available yet. Approved builders can still use <code>docs</code> in-game.</p></article>'
+   $('#main').innerHTML='<article><div class="eyebrow">Dark Wizardry</div><h1>Builder library</h1><p><a href="https://darkwiz.org/builder/">Sign in with MudVault</a> to browse the private builder library. You can also use <code>docs</code> in-game.</p></article>'
  }
  else if(titles[k]) library(k);
  else $('#main').innerHTML=home()
